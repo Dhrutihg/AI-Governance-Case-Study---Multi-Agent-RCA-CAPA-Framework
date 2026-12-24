@@ -56,6 +56,6 @@ The assessment reflects the system's understood state during the author's involv
 ## 4. Stage 2 Outcome
 
 Stage 2 established a structured inventory of potential AI-related risk scenarios across the seven identified risk domains.
-The detailed risk scenarios and assessment observations are documented in the following register: https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Detailed_AI_RCA_CAPA_Risk_Scenarios.xlsx
+The detailed risk scenarios and assessment observations are documented in the following register: [Detailed Risk Scenario Regsiter] (https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Detailed_AI_RCA_CAPA_Risk_Scenarios.xlsx)
 
 The consolidated risk assessment register provides the reference for Stage 3, which maps existing governance controls against the identified scenarios. Their coverage and effectiveness are subsequently evaluated in Stage 4, including the identification of residual risks and governance gaps.
