@@ -1,0 +1,40 @@
+# Stage 2: AI Risk Identification and Assessment
+
+## 1. Overview
+
+This stage documents the identification and assessment of potential AI-related risks associated with the multi-agent RCA/CAPA framework.
+
+The assessment considers risks arising from the system's architecture, data dependencies, AI models, retrieval mechanisms, agent interactions, human oversight, security and operational processes.
+
+The identified risks are documented as structured risk scenarios, providing a basis for evaluating the governance controls implemented within the framework and determining the extent to which they address the identified risks.
+
+## 2. Purpose
+
+The purpose of this stage is to:
+
+- Identify potential risks associated with the design, development and intended use of the AI-assisted RCA/CAPA framework.
+- Assess the potential likelihood and impact of the identified risk scenarios.
+- Establish an inherent risk profile to support risk prioritisation.
+- Provide a structured basis for mapping existing governance controls against identified risks in the subsequent stage.
+
+## 3. Scope
+
+The risk assessment covers the AI-assisted RCA/CAPA framework within the system boundaries established in Stage 1.
+
+The assessment includes risks relating to:
+
+- Data governance, quality and integrity.
+- Model behaviour and reliability.
+- Retrieval quality and historical knowledge-base integrity.
+- Multi-agent orchestration and coordination.
+- Human oversight and decision accountability.
+- Security and access management.
+- Operational resilience and failure handling.
+- Transparency, traceability and auditability.
+- Lifecycle governance and change management.
+
+The assessment focuses on potential risks associated with the framework's architecture, functionality and intended use. It does not constitute an independent technical security audit, model validation exercise or assessment of the underlying enterprise infrastructure.
+
+Existing governance controls are not evaluated for effectiveness at this stage. Control mapping and effectiveness evaluation are addressed separately in Stages 3 and 4, respectively.
+
+The assessment reflects the system's understood state during the period of the author's involvement. Technical aspects that could not be independently verified are treated accordingly.
