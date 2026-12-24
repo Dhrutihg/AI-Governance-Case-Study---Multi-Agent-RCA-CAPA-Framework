@@ -30,13 +30,12 @@ The framework was developed to address three primary objectives:
 
 The current framework focuses on selected firmware components:
 
-- BIOS
-- Connectivity
-- Selected drivers
+- Selected critical drivers
+- Selected firmware drivers
 
 These components were selected because they experience relatively higher volumes of customer-reported defects compared with other software components.
 
-The framework is not intended to process every software defect across the organisation.
+The current implementation is limited to these selected firmware components. The framework's scope may be expanded to cover additional software, firmware and platform components in future iterations.
 
 ## 4. System Architecture
 
@@ -59,10 +58,10 @@ The framework consists of eight specialised AI agents coordinated by an Orchestr
 |---|---|
 | OpenAI GPT-4 | LLM used for analysis and recommendations |
 | Internal organisational AI gateway | Provides access to the LLM |
-| SSO and Personal Access Token (PAT) | Authentication for gateway and Databricks access |
+| SSO and Personal Access Token (PAT) | Authentication for gateway and Centralized Data Platform access |
 | TF-IDF cosine similarity | Text vectorisation and similarity calculation |
 | ChromaDB | Vector database and storage of AI-generated outputs |
-| Databricks | Source defect data and destination for human-approved outputs |
+| Centralized Data Platform | Source defect data and destination for human-approved outputs |
 | VS Code | Current development and execution environment |
 
 The framework is currently a development-stage prototype and has not yet been fully deployed.
@@ -91,11 +90,11 @@ The framework uses Databricks and ChromaDB for different data-storage purposes.
 
 | Data category | Storage location | Purpose |
 |---|---|---|
-| Original defect data | Databricks | Source engineering information |
+| Original defect data | Centralized Data Platform | Source engineering information |
 | Vector data | ChromaDB | Similarity-based historical defect retrieval |
 | AI-generated RCA/CAPA | ChromaDB | Storage of generated analysis |
-| Human feedback and rejected outputs | ChromaDB | Retention of AI-generated and associated review information |
-| Human-approved RCA/CAPA | Databricks | Accepted analysis transferred to the engineering data environment |
+| Human feedback and rejected outputs | ChromaDB | Retention of AI-generated outputs and associated review information |
+| Human-approved RCA/CAPA | Centralized Data Platform | Accepted analysis transferred to the engineering data environment |
 
 The vector database is incrementally updated with historical defect information. Only closed defects are indexed.
 
@@ -153,7 +152,7 @@ The proposed functionality includes:
 1. Reviewer enters corrected RCA and CAPA when rejecting an AI-generated recommendation.
 2. Corrected human input is fed back into the framework.
 3. The framework performs one additional RCA/CAPA analysis.
-4. If the second output is rejected, it remains outside the official Databricks records.
+4. If the second output is rejected, it remains outside the official Centralized Data Platform records.
 
 These capabilities are documented as planned enhancements and are not considered existing operational controls.
 
