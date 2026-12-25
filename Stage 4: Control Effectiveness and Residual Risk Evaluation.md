@@ -74,16 +74,16 @@ The findings, residual risks and recommendations from this stage serve as the pr
 
 The detailed control effectiveness evaluation, overall findings, residual risks and recommendations are documented in the following supporting Excel workbook:
 
-[Agent risk control evaluation.xlsx](Assessment%20Records/Mod%20risk%20control%20eval.xlsx)
+[Agent risk control evaluation.xlsx](https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Assessment%20Records/Agent%20Risk%20control%20Eval.xlsx)
 
-[Governance risk control evaluation.xlsx]
+[Governance risk control evaluation.xlsx](https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Assessment%20Records/Gov%20Risk%20control%20Eval.xlsx)
 
-[Model risk control evaluation.xlsx]
+[Model risk control evaluation.xlsx](https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Assessment%20Records/Mod%20risk%20control%20eval.xlsx)
 
-[Data risk control evaluation.xlsx]
+[Data risk control evaluation.xlsx](https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Assessment%20Records/Data%20Risk%20Control%20Eval.xlsx)
 
-[Operations risk control evaluation.xlsx]
+[Operations risk control evaluation.xlsx](https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Assessment%20Records/Ops%20Risk%20Control%20Eval.xlsx)
 
-[Human Review risk control evaluation.xlsx]
+[Human Review risk control evaluation.xlsx](https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Assessment%20Records/Hum%20Risk%20Control%20Eval.xlsx)
 
-[Security risk control evaluation.xlsx]
+[Security risk control evaluation.xlsx](https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Assessment%20Records/Sec%20Risk%20Control%20Eval.xlsx)
