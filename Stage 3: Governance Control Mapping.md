@@ -51,4 +51,5 @@ The completed control inventory and risk-to-control mapping serve as the primary
 
 The detailed control inventory and risk-to-control mapping are documented in the supporting Excel workbook:
 
-[Control Inventory.xlsx]()
+[Control Inventory.xlsx](https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Assessment%20Records/AI_Governance_Control_Inventory%20List.xlsx)
+[Control Mapping.xlsx](https://github.com/Dhrutihg/AI-Governance-Case-Study---Multi-Agent-RCA-CAPA-Framework/blob/main/Assessment%20Records/Control%20Mapping.xlsx)
